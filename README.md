@@ -178,6 +178,7 @@ This is for college assignment.
 | [0455-assign-cookies](https://github.com/rishuawasthi/Data-Structure/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/rishuawasthi/Data-Structure/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/rishuawasthi/Data-Structure/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/rishuawasthi/Data-Structure/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/rishuawasthi/Data-Structure/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/rishuawasthi/Data-Structure/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/rishuawasthi/Data-Structure/tree/master/0724-find-pivot-index) |
@@ -206,6 +207,7 @@ This is for college assignment.
 | [0409-longest-palindrome](https://github.com/rishuawasthi/Data-Structure/tree/master/0409-longest-palindrome) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/rishuawasthi/Data-Structure/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/rishuawasthi/Data-Structure/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/rishuawasthi/Data-Structure/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/rishuawasthi/Data-Structure/tree/master/0645-set-mismatch) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/rishuawasthi/Data-Structure/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1386-cinema-seat-allocation](https://github.com/rishuawasthi/Data-Structure/tree/master/1386-cinema-seat-allocation) |
@@ -267,6 +269,7 @@ This is for college assignment.
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/rishuawasthi/Data-Structure/tree/master/0238-product-of-array-except-self) |
 | [0523-continuous-subarray-sum](https://github.com/rishuawasthi/Data-Structure/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/rishuawasthi/Data-Structure/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/rishuawasthi/Data-Structure/tree/master/0724-find-pivot-index) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/rishuawasthi/Data-Structure/tree/master/1422-maximum-score-after-splitting-a-string) |
 ## Pigeonhole Principle
