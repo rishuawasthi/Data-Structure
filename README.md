@@ -91,6 +91,7 @@ This is for college assignment.
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/rishuawasthi/Data-Structure/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/rishuawasthi/Data-Structure/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/rishuawasthi/Data-Structure/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/rishuawasthi/Data-Structure/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/rishuawasthi/Data-Structure/tree/master/0338-counting-bits) |
@@ -166,6 +167,7 @@ This is for college assignment.
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rishuawasthi/Data-Structure/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/rishuawasthi/Data-Structure/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/rishuawasthi/Data-Structure/tree/master/0135-candy) |
+| [0136-single-number](https://github.com/rishuawasthi/Data-Structure/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/rishuawasthi/Data-Structure/tree/master/0162-find-peak-element) |
 | [0179-largest-number](https://github.com/rishuawasthi/Data-Structure/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/rishuawasthi/Data-Structure/tree/master/0189-rotate-array) |
