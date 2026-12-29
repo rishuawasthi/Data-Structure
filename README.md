@@ -16,6 +16,7 @@ This is for college assignment.
 | [0342-power-of-four](https://github.com/rishuawasthi/Data-Structure/tree/master/0342-power-of-four) |
 | [0380-insert-delete-getrandom-o1](https://github.com/rishuawasthi/Data-Structure/tree/master/0380-insert-delete-getrandom-o1) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/rishuawasthi/Data-Structure/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0507-perfect-number](https://github.com/rishuawasthi/Data-Structure/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/rishuawasthi/Data-Structure/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/rishuawasthi/Data-Structure/tree/master/0523-continuous-subarray-sum) |
 | [0836-rectangle-overlap](https://github.com/rishuawasthi/Data-Structure/tree/master/0836-rectangle-overlap) |
